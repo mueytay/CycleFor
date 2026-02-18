@@ -2,6 +2,7 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
+
         System.out.println("Задание 1");
         System.out.println(" ");
         for (int i = 0; i <= 10; i++) {
